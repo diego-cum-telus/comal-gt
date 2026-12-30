@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Pepián de pollo",
+    "detail": "Arroz y tamalito",
+    "price": 32,
+    "zone": "Zona 10"
+  },
+  {
+    "name": "Jocón de pollo",
+    "detail": "Arroz y aguacate",
+    "price": 45,
+    "zone": "Zona 10"
+  },
+  {
+    "name": "Pescado frito",
+    "detail": "Ensalada y limón",
+    "price": 38,
+    "zone": "Zona 10"
+  },
+  {
+    "name": "Enchiladas",
+    "detail": "Remolacha y huevo",
+    "price": 28,
+    "zone": "Zona 10"
+  },
+  {
+    "name": "Hilachas",
+    "detail": "Frijoles y arroz",
+    "price": 35,
+    "zone": "Zona 10"
+  },
+  {
+    "name": "Caldo de res",
+    "detail": "Verduras y tortillas",
+    "price": 23,
+    "zone": "Zona 10"
+  }
+]
