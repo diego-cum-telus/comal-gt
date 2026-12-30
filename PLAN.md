@@ -16,6 +16,16 @@ Parent company Prosus reported US$11.65 billion in consolidated net profit for t
 
 Prosus reported an operating loss at group level. Investments contributed to net profit. The iFood figure is adjusted EBIT and includes other services. The cited results are company-wide. They do not demonstrate product profitability in Guatemala.
 
+## Download evidence and profit test
+
+[iFood on Google Play](https://play.google.com/store/apps/details?hl=en&id=br.com.brainweb.ifood) shows **100M+ worldwide Android downloads**. This public lifetime threshold covers the entire reference app. It excludes iOS and cannot tell us how many users are active, local or paying. The prototype has no published install or profit history.
+
+No comparable Guatemala download figure was verified for this app. Measure local adoption directly.
+
+Track the first 100 new Guatemala installs by acquisition channel in a future release. Count activation when a user saves a ticket with a chosen pickup time. Measure day-seven return among all new installs old enough to qualify. In the pilot use manual counts with consent. Keep sample data and staff installs separate.
+
+The proposed contribution per paid kitchen is **Q75**. Track payer conversion separately from installs, especially when one organization pays for several users. Subtract acquisition spending, support and actual fixed costs from the cohort’s revenue before judging profit. Stop paid promotion if the cost to win a payer exceeds three months of retained contribution for a subscription or one sale’s contribution for a one-off purchase.
+
 ## First 30 days
 
 1. **Week 1** — Recruit three kitchens and two nearby offices. Count daily walk-ins and late pickups separately.
